@@ -1,0 +1,6 @@
+# Define owners para o repositório inteiro
+* @mglessa
+
+# Ou por pasta
+#/src/main/java/ @backenduser
+#/src/main/resources/ @devopsuser
